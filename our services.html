@@ -1,0 +1,1578 @@
+<html>
+     <head>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="index.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<style>
+    
+/* Contact Hero Banner */
+.contact-hero {
+    width: 100%;
+    min-height: 500px;
+
+    background-image: url("Contact.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    padding: 35px 5.5%;
+    overflow: hidden;
+}
+
+.contact-hero-content {
+    width: 55%;
+    position: relative;
+    z-index: 1;
+}
+
+.contact-hero-script {
+    font-family: 'Allura', cursive;
+    color: #fff;
+    font-size: clamp(38px, 4.5vw, 62px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 0 0 25px;
+    text-shadow: 2px 3px 7px rgba(0, 0, 0, 0.45);
+}
+
+.contact-hero-title {
+    color: #202431;
+    font-family: Arial, sans-serif;
+    font-size: clamp(42px, 6.8vw, 90px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .contact-hero {
+        min-height: 400px;
+        padding: 30px 4%;
+        background-position: center;
+    }
+
+    .contact-hero-content {
+        width: 60%;
+    }
+
+    .contact-hero-script {
+        font-size: 38px;
+        margin-bottom: 20px;
+    }
+
+    .contact-hero-title {
+        font-size: clamp(35px, 6vw, 52px);
+        line-height: 1.15;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .contact-hero {
+        min-height: 320px;
+        padding: 20px;
+        background-position: 60% center;
+    }
+
+    .contact-hero-content {
+        width: 70%;
+    }
+
+    .contact-hero-script {
+        font-size: 29px;
+        margin-bottom: 15px;
+    }
+
+    .contact-hero-title {
+        font-size: 30px;
+        line-height: 1.15;
+        letter-spacing: 0;
+    }
+}
+
+/* Our Services Section */
+.our-services-section {
+    width: 100%;
+    background-color: #f8f8f8;
+    text-align: center;
+    padding: 0 7% 38px;
+    margin: 0;
+}
+
+.our-services-section .services-script-title {
+    font-family: 'Allura', cursive;
+    font-size: 36px;
+    font-weight: 400;
+    color: #39a6d9;
+    line-height: 1.2;
+    margin: 0 0 28px;
+}
+
+.our-services-section .services-main-title {
+    max-width: 1100px;
+    margin: 0 auto 15px;
+    font-family: Arial, sans-serif;
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 500;
+    line-height: 1.04;
+    letter-spacing: 3px;
+    color: #202431;
+    text-transform: uppercase;
+}
+
+.our-services-section .services-description {
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #171717;
+}
+
+/* Bottom color strip */
+.services-bottom-strip {
+    width: 100%;
+    height: 9px;
+    background: linear-gradient(
+        to right,
+        #dceaf7 0%,
+        #dceaf7 50%,
+        #eeeeee 50%,
+        #eeeeee 100%
+    );
+}
+
+/* Tablet and mobile */
+@media (max-width: 768px) {
+    .our-services-section {
+        padding: 20px 5% 30px;
+    }
+
+    .our-services-section .services-script-title {
+        font-size: 30px;
+        margin-bottom: 22px;
+    }
+
+    .our-services-section .services-main-title {
+        font-size: 30px;
+        letter-spacing: 1.5px;
+        line-height: 1.15;
+        margin-bottom: 18px;
+    }
+
+    .our-services-section .services-description {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 480px) {
+    .our-services-section .services-main-title {
+        font-size: 25px;
+        letter-spacing: 1px;
+    }
+}
+
+/* Services Cards Section */
+.service-cards-section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.service-cards-section .service-card {
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 78px 20px 0;
+}
+
+.service-cards-section .new-builds {
+    background-color: #dce9f7;
+}
+
+.service-cards-section .new-owners {
+    background-color: #eeeeee;
+}
+
+.service-cards-section .service-card h2 {
+    color: #43a2d0;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    margin: 0 0 35px;
+}
+
+.service-cards-section .service-card p {
+    color: #111;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    margin: 0 0 25px;
+}
+
+.service-cards-section .service-button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #202431;
+    color: #fff;
+    border: none;
+    border-radius: 0;
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.service-cards-section .service-button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .service-cards-section .service-card {
+        min-height: 320px;
+        padding: 45px 18px 0;
+    }
+
+    .service-cards-section .service-card h2 {
+        font-size: 29px;
+        margin-bottom: 25px;
+    }
+
+    .service-cards-section .service-card p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}
+
+/* New Crew and New Look Section */
+.crew-look-section {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.crew-look-section .service-card {
+    min-height: 398px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 6px 59px;
+}
+
+.crew-look-section .crew-card {
+    background-color: #eeeeee;
+}
+
+.crew-look-section .look-card {
+    background-color: #dce9f7;
+}
+
+.crew-look-section .service-card h2 {
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    color: #43a2d0;
+    margin: 0 0 35px;
+}
+
+.crew-look-section .service-card p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #111111;
+    margin: 0 0 25px;
+}
+
+.crew-look-section .service-button {
+    width: 100%;
+    min-height: 44px;
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #202431;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    border-radius: 0;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.crew-look-section .service-button:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .crew-look-section .service-card {
+        min-height: 330px;
+        padding: 45px 15px 35px;
+    }
+
+    .crew-look-section .service-card h2 {
+        font-size: 29px;
+        margin-bottom: 25px;
+    }
+
+    .crew-look-section .service-card p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}
+
+
+/* Yacht Crew Quote Section */
+.crew-quote-section {
+    width: 100%;
+    background-color: #f8f8f8;
+    padding: 42px 5% 36px;
+    text-align: center;
+    margin: 0;
+}
+
+.crew-quote-section p {
+    max-width: 1100px;
+    margin: 0 auto;
+    color: #43a2d0;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.9;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .crew-quote-section {
+        padding: 30px 20px;
+    }
+
+    .crew-quote-section p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 480px) {
+    .crew-quote-section p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+/* Yacht Crew Quote Section */
+.crew-quote-section {
+    width: 100%;
+    background-color: #f8f8f8;
+    padding: 42px 5% 36px;
+    text-align: center;
+    margin: 0;
+}
+
+.crew-quote-section p {
+    max-width: 1100px;
+    margin: 0 auto;
+    color: #43a2d0;
+    font-family: Arial, sans-serif;
+    font-size: 23px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.9;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .crew-quote-section {
+        padding: 30px 20px;
+    }
+
+    .crew-quote-section p {
+        font-size: 18px;
+        line-height: 1.7;
+    }
+}
+
+@media (max-width: 480px) {
+    .crew-quote-section p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+}
+
+.customize-banner {
+    width: 100%;
+    height: 540px;
+
+    background-image: url("yacht-3.webp");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    text-align: center;
+    padding: 105px 20px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.customize-banner h1 {
+    max-width: 950px;
+    margin: 0 auto;
+
+    font-family: Arial, sans-serif;
+    font-size: clamp(42px, 7vw, 90px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 2px;
+
+    color: #202431;
+    text-transform: uppercase;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .customize-banner {
+        height: 450px;
+        padding-top: 75px;
+        background-position: center center;
+    }
+
+    .customize-banner h1 {
+        font-size: clamp(38px, 7vw, 58px);
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .customize-banner {
+        height: 350px;
+        padding: 55px 15px 0;
+        background-position: center center;
+    }
+
+    .customize-banner h1 {
+        font-size: 34px;
+        line-height: 1.15;
+    }
+}
+
+/* Customization Introduction */
+.customization-intro {
+    width: 100%;
+    background-color: #f8f8f8;
+    text-align: center;
+    padding: 22px 5% 40px;
+}
+
+.customization-intro p {
+    max-width: 1120px;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.8;
+    color: #111;
+}
+
+/* Three Customization Cards */
+.customization-options {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.customization-options .option-card {
+    min-height: 404px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 56px 20px 18px;
+}
+
+.customization-options .option-blue {
+    background-color: #dce9f7;
+}
+
+.customization-options .option-grey {
+    background-color: #eeeeee;
+}
+
+.customization-options .option-card h2 {
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    line-height: 1.05;
+    color: #43a2d0;
+    margin: 0 0 36px;
+}
+
+.customization-options .option-card p {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #111;
+    margin: 0 0 25px;
+}
+
+.customization-options .option-button {
+    width: 100%;
+    min-height: 43px;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #202431;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+    border-radius: 0;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.customization-options .option-button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 767.98px) {
+    .customization-intro {
+        padding: 25px 18px 30px;
+    }
+
+    .customization-intro p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .customization-options .option-card {
+        min-height: 350px;
+        padding: 42px 20px 20px;
+    }
+
+    .customization-options .option-card h2 {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .customization-options .option-card p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+}
+
+
+</style>
+    </head>
+    <body>
+        
+        <section class="1">
+        <div class="contain">
+            <div class="nav-contain">
+                 <div class="logo-side">
+                <div class="d-flex gap-3"><span class="fs-5"><i class="fa-brands fa-facebook-f"></i></span>
+                    <span><i class="fa-brands fa-square-font-awesome-stroke"></i></span></div>
+               
+            </div>
+            <div class="points-side">
+                <div class="points ">
+                <ul class="d-flex gap-4">
+                 <li>
+                    RECYCLE YACHT UNIFORM
+            </li>
+                <li>OUR SERVICES</li>
+                <li>COSTOMIZATION</li>
+                <li>BRAND</li>
+                <li>CONTACT</li>
+
+                </ul>
+            
+
+                </div>
+                
+            </div>
+
+            </div>
+           
+        </div>
+        </section>
+        <section class="2">
+          
+   <!-- Dusri Patti - Logo + Menu -->
+<div class="main-navbar mt-3  justify-center w-full  ">
+  <div class="contai  d-flex " style="gap:80px; ">
+    
+    <!-- Left Logo -->
+   <div class="logo " style="margin-left: 35px;">
+    <img src="liquid-yachtwear-logo-desktop.webp"
+         alt="logo"
+         style="height: 50px;">
+</div>
+
+    <!-- Right Menu -->
+     <div class="list  -ml-4" style="margin-left: 85px;">
+    <ul class="navbar-nav d-flex flex-row  gap-4 mr-4 list-unstyled m-0">
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">LADIES</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">YACHT CREW SKORTS</a></li>
+          <li><a class="dropdown-item" href="#">POLOS</a></li>
+          <li><a class="dropdown-item" href="#">SKIRTS & PANTS</a></li>
+          <li><a class="dropdown-item" href="#">BLOUSES</a></li>
+          <li><a class="dropdown-item" href="#">YACHT DRESSES</a></li>
+          <li><a class="dropdown-item" href="#">SHORTS</a></li>
+          <li><a class="dropdown-item" href="#">TEES</a></li>
+          <li><a class="dropdown-item" href="#">SWEATERS</a></li>
+        </ul>
+      </li>
+      <li class="nav-item">
+    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">MENS</a>
+     <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">MEN'S YACHT SHORTS</a></li>
+          <li><a class="dropdown-item" href="#">MEN'S TACHT PANTS</a></li>
+          <li><a class="dropdown-item" href="#">MEN'S CREW POLO SHIRTS</a></li>
+          <li><a class="dropdown-item" href="#">TEES</a></li>
+          <li><a class="dropdown-item" href="#">DRESS SHIRTS</a></li>
+          <li><a class="dropdown-item" href="#">SWEATERS</a></li>
+         
+        </ul>
+
+</li>
+      <li class="nav-item">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">OUTERWEAR</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">FLEECES</a></li>
+          <li><a class="dropdown-item" href="#">JACKETS</a></li>
+          <li><a class="dropdown-item" href="#">FOUL WEATHER</a></li>
+          <li><a class="dropdown-item" href="#">HODDIES</a></li>
+        </ul>
+    </li>
+      <li class="nav-item">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">SHOES</a>
+         <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">LADIES SHOSE</a></li>
+          <li><a class="dropdown-item" href="#">MEN'S SHOSE</a></li>
+        </ul>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">SWIM</a>
+         <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#"></a>BOARD SHORTS</li>
+          <li><a class="dropdown-item" href="#"></a>RASH GUARDS & SUN</li>
+           <li><a class="dropdown-item" href="#"></a>SHIRTS</li>
+          
+        </ul>
+    </li>
+      <li class="nav-item">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">CHEF & ENGINEER</a>
+         <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#"></a>APRONS</li>
+          <li><a class="dropdown-item" href="#"></a>CHEF JACKTS</li>
+           <li><a class="dropdown-item" href="#"></a>CHEF PANTS</li>
+           <li><a class="dropdown-item" href="#"></a>CHEF SHOES</li>
+           <li><a class="dropdown-item" href="#"></a>OVERALLS</li>
+        </ul>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">GUEST</a>
+         <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#"></a>ROBES & TOWELS</li>
+           <li><a class="dropdown-item" href="#"></a>SUNCARE</li>
+           
+        </ul>
+    </li>
+     <li class="nav-item">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">KIDS</a>
+         <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#"></a>INFANT</li>
+          <li><a class="dropdown-item" href="#"></a>TODDLER</li>
+           <li><a class="dropdown-item" href="#"></a>YOUTH</li>
+           
+        </ul>
+    </li>
+     <li class="nav-item">
+        <a class="nav-link" href="#">SUSTAINABLE</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="#">CATALOG</a>
+    </li>
+    
+    
+    </ul>
+</div>
+  </div>
+</div>
+        </section>
+        <section class="3">
+            
+<!-- Contact Hero Banner -->
+<section class="contact-hero">
+    <div class="container-fluid p-0">
+        <div class="contact-hero-content">
+
+            <h3 class="contact-hero-script">
+                Liquid Yacht Wear
+            </h3>
+
+            <h1 class="contact-hero-title">
+                WE KNOW THE<br>
+                DEMANDS OF<br>
+                YACHTING
+            </h1>
+
+        </div>
+    </div>
+</section>
+
+        </section>
+        <section class="4">
+            
+<!-- Our Services Section -->
+<section class="our-services-section">
+
+    <h3 class="services-script-title">
+        Our Services
+    </h3>
+
+    <h2 class="services-main-title">
+        YACHT CREW UNIFORM PROGRAMS<br>
+        THAT<br>
+        RISE ABOVE THE REST
+    </h2>
+
+    <p class="services-description">
+        We know the demands of yachting – Liquid was born from a former yachtie who was tired of not being able to find stylish, functional, and comfortable yacht uniform. Contact our team to get the perfect look from head to toe, customized to meet the owner’s discerning taste and your need for style, comfort, and the ability of the uniform to keep up with your 20+ hour workdays!
+    </p>
+
+</section>
+
+<!-- Bottom Color Strip -->
+<div class="services-bottom-strip"></div>
+
+        </section>
+        <section class="4">
+            
+<!-- New Builds & New Owners Section -->
+<section class="service-cards-section container-fluid">
+    <div class="row g-0">
+
+        <!-- NEW BUILDS -->
+        <div class="col-md-6">
+            <div class="service-card new-builds">
+
+                <h2>NEW BUILDS</h2>
+
+                <p>
+                    Our team specializes in helping create the perfect look for new builds.
+                    We can provide a look book with a mockup of the custom options tailored
+                    to match the exquisiteness of the new build on launch day.
+                </p>
+
+                <a href="#" class="service-button">
+                    GET STARTED
+                </a>
+
+            </div>
+        </div>
+
+        <!-- NEW OWNERS / REFIT -->
+        <div class="col-md-6">
+            <div class="service-card new-owners">
+
+                <h2>NEW OWNERS / REFIT</h2>
+
+                <p>
+                    A new yacht owner means a new look! Come in and get help designing
+                    the perfect uniform options that the new owner will love (and you will too!).
+                </p>
+
+                <a href="#" class="service-button">
+                    GET STARTED
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+    
+<!-- New Crew / Top Ups and New Look Section -->
+
+    <div class="row g-0">
+
+        <!-- LEFT BOX: NEW CREW / TOP UPS -->
+        <div class="col-md-6">
+            <div class="service-card crew-card">
+
+                <h2>NEW CREW / TOP UPS</h2>
+
+                <p>
+                    Crew changes all the time, so we make it easy to outfit the new crew.
+                    No minimum order + knowing your boat’s order history = easy ordering and
+                    happy crew!
+                </p>
+
+                <a href="#" class="service-button">
+                    GET STARTED
+                </a>
+
+            </div>
+        </div>
+
+        <!-- RIGHT BOX: NEW LOOK -->
+        <div class="col-md-6">
+            <div class="service-card look-card">
+
+                <h2>NEW LOOK</h2>
+
+                <p>
+                    Sometimes it’s just time for something new! We’ll help you customize
+                    the new look that will set you apart from the rest.
+                </p>
+
+                <a href="#" class="service-button">
+                    GET STARTED
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+
+
+</section>
+
+        </section>
+        <section class="5">
+            
+<!-- Crew Quote Section -->
+<section class="crew-quote-section">
+    <div class="container-fluid">
+        <p class="text-nowrap">
+            The crew on Bravo’s Below Deck and the crew from the most discerning and demanding yachts come
+            <br><span>to Liquid for the best uniform.</span>
+            
+        </p>
+    </div>
+</section>
+
+        </section>
+        <section class="6">
+            
+<!-- Customize Banner Section -->
+<section class="customize-banner">
+
+    <div class="container-fluid">
+        <h1>
+            FOR EXTRA WOW,<br>
+            CUSTOMIZE
+        </h1>
+    </div>
+
+    <!-- Back to top button -->
+    <a href="#" class="customize-back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </a>
+
+</section>
+
+        </section>
+        <section class="7">
+            
+<section class="container-fluid p-0">
+
+    <!-- Top Text -->
+    <div class="text-center px-4 py-4" style="background-color: #f8f8f8;">
+        <p class="fw-bold mb-0 mx-auto"
+           style="max-width: 1150px; font-size: 20px; line-height: 1.8;">
+            The best uniform starts with Liquid Yacht Wear on the label and then gets customized with your boat name or logo!
+            We offer more ways to customize than anywhere else.
+        </p>
+    </div>
+
+    <div class="row g-0">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="text-center d-flex flex-column"
+                 style="background-color:#dce9f7; min-height:387px;">
+
+                <h2 class="fw-normal mt-5 mb-4 px-2"
+                    style="color:#36b6df; font-size:36px; letter-spacing:3px; line-height:1.12;">
+                    IN-HOUSE<br>EMBROIDERY
+                </h2>
+
+                <p class="px-2 mb-0"
+                   style="font-size:18px; line-height:1.8;">
+                    From logo digitization to specialty options like UFF
+                    embroidery on hats and reflective stitching, we’ve got
+                    you covered. Need it fast? Our rush service delivers
+                    when time is tight.
+                </p>
+
+                <div class="text-center mt-5">
+                    <a href="#" class="btn btn-dark rounded-0 fw-bold"
+                       style="width:100%; font-size:13px; letter-spacing:1px;">
+                        GET STARTED
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+            <div class="text-center d-flex flex-column"
+                 style="background-color:#eeeeee; min-height:387px;">
+
+                <h2 class="fw-normal mt-5 mb-4 px-2"
+                    style="color:#36b6df; font-size:36px; letter-spacing:3px; line-height:1.12;">
+                    SILK SCREENING
+                </h2>
+
+                <p class="px-2 mb-0"
+                   style="font-size:18px; line-height:1.8;">
+                    From single-color to full-color designs, we know
+                    silk screening inside and out. Whether it’s tees,
+                    giveaways, or stretchy prints for rash guards,
+                    we’ll make your yacht shirts your best yet.
+                </p>
+
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-dark rounded-0 fw-bold"
+                       style="width:100%; font-size:13px; letter-spacing:1px;">
+                        GET STARTED
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+            <div class="text-center d-flex flex-column"
+                 style="background-color:#dce9f7; min-height:387px;">
+
+                <h2 class="fw-normal mt-5 mb-4 px-2"
+                    style="color:#36b6df; font-size:36px; letter-spacing:3px; line-height:1.12;">
+                    SUBLIMATION
+                </h2>
+
+                <p class="px-2 mb-0"
+                   style="font-size:18px; line-height:1.8;">
+                    Get the print without bulk. We can sublimate
+                    polyester garments without losing any of the
+                    breathability.
+                </p>
+
+                <div class="text-center mt-3">
+                    <a href="#" class="btn btn-dark rounded-0 fw-bold"
+                       style="width:100%; font-size:13px; letter-spacing:1px;">
+                        GET STARTED
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+ <section class="2nd-last1 ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Newsletter Section</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Stylish Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .newsletter {
+            background-color: #d6d6d6;
+            min-height: 180px;
+            display: flex;
+            align-items: center;
+        }
+
+        .newsletter-inner {
+            max-width: 1040px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .newsletter-heading {
+            color: #202633;
+            font-size: 26px;
+            font-weight: 600;
+            line-height: 1.2;
+            margin: 0;
+            white-space: nowrap;
+        }
+
+        .newsletter-script {
+            color: #ffffff;
+            font-family: 'Great Vibes', cursive;
+            font-size: 43px;
+            line-height: 1.2;
+            text-align: right;
+            white-space: nowrap;
+            margin-top: -1px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            width: 100%;
+            height: 56px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            min-width: 0;
+            height: 56px;
+            background-color: #ffffff;
+            border: none;
+            border-radius: 0;
+            padding: 0 22px;
+            font-size: 13px;
+            outline: none;
+        }
+
+        .newsletter-form button {
+            flex: 0 0 122px;
+            height: 56px;
+            background-color: #202633;
+            color: #ffffff;
+            border: none;
+            border-radius: 0;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .newsletter-form button:hover {
+            background-color: #202633;
+            color: #ffffff;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 767px) {
+            .newsletter {
+                padding: 30px 0;
+            }
+
+            .newsletter-heading {
+                font-size: 21px;
+                white-space: normal;
+            }
+
+            .newsletter-script {
+                font-size: 36px;
+                text-align: left;
+            }
+
+            .newsletter-form {
+                margin-top: 20px;
+            }
+
+            .newsletter-form button {
+                flex-basis: 100px;
+            }
+        }
+    </style>
+</head>
+    <section class="newsletter">
+        <div class="container newsletter-inner">
+            <div class="row align-items-center">
+
+                <!-- LEFT HEADING -->
+                <div class="col-lg-6 col-md-6">
+                    <h2 class="newsletter-heading">
+                        STAY IN THE KNOW ABOUT
+                    </h2>
+
+                    <div class="newsletter-script">
+                        News and Events
+                    </div>
+                </div>
+
+                <!-- RIGHT EMAIL FORM -->
+                <div class="col-lg-6 col-md-6">
+                    <form class="newsletter-form"
+                          onsubmit="event.preventDefault();">
+
+                        <input
+                            type="email"
+                            placeholder="Email address"
+                            aria-label="Email address"
+                            required>
+
+                        <button type="submit">
+                            I'M IN
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    </section>
+    <section class="last">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquid Yacht Footer</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Main Footer */
+        .main-footer {
+            width: 100%;
+            background-color: #202633;
+            color: #ffffff;
+            padding: 45px 0 100px;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        /* Logo Section */
+        .footer-logo {
+            width: 100%;
+            max-width: 240px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .footer-description {
+            margin-top: 105px;
+            font-size: 15px;
+            line-height: 26px;
+            letter-spacing: 0.5px;
+            text-align: center;
+        }
+
+        /* Contact Heading */
+        .contact-heading {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 0 0 32px;
+            text-transform: uppercase;
+        }
+
+        /* Flags */
+        .flag {
+            width: 100px;
+            height: 66px;
+            object-fit: cover;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .contact-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 22px;
+        }
+
+        .contact-address {
+            font-size: 14px;
+            line-height: 20px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .contact-link {
+            display: block;
+            color: #39a9ff;
+            text-decoration: none;
+            font-size: 14px;
+            letter-spacing: 0.4px;
+            margin-bottom: 18px;
+        }
+
+        .contact-link:hover {
+            color: #ffffff;
+        }
+
+        /* Footer Navigation */
+        .footer-nav {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .footer-nav li {
+            margin-bottom: 27px;
+        }
+
+        .footer-nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+        .footer-nav a:hover {
+            color: #39a9ff;
+        }
+
+        /* Copyright Bar */
+        .copyright-bar {
+            width: 100%;
+            background-color: #171e2a;
+            color: #ffffff;
+            padding: 28px 30px;
+        }
+
+        .copyright-text {
+            font-size: 13px;
+            letter-spacing: 0.7px;
+            margin: 0;
+        }
+
+        .social-icons a {
+            color: #ffffff;
+            font-size: 19px;
+            margin-left: 22px;
+            text-decoration: none;
+        }
+
+        .social-icons a:hover {
+            color: #39a9ff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 991px) {
+            .main-footer {
+                padding: 40px 0 55px;
+            }
+
+            .footer-description {
+                margin-top: 30px;
+                margin-bottom: 35px;
+            }
+
+            .contact-heading {
+                margin-bottom: 25px;
+            }
+
+            .footer-nav li {
+                margin-bottom: 18px;
+            }
+
+            .footer-column {
+                margin-bottom: 35px;
+            }
+        }
+
+        @media (max-width: 575px) {
+            .footer-container {
+                padding: 0 22px;
+            }
+
+            .footer-logo {
+                max-width: 220px;
+            }
+
+            .contact-heading {
+                font-size: 17px;
+            }
+
+            .flag {
+                width: 90px;
+                height: 60px;
+            }
+
+            .copyright-bar {
+                padding: 22px 15px;
+            }
+
+            .copyright-text {
+                font-size: 11px;
+                line-height: 22px;
+            }
+
+            .social-icons a {
+                margin-left: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= MAIN FOOTER ================= -->
+    <footer class="main-footer">
+
+        <div class="container-fluid footer-container">
+
+            <div class="row">
+
+                <!-- COLUMN 1: LOGO AND DESCRIPTION -->
+                <div class="col-lg-3 col-md-6 col-12 footer-column">
+
+                    <div class="text-center">
+
+                        <!-- Apna logo yahan lagayen -->
+                        <img src="liquid-yachtwear-logo-desktop.webp"
+                             alt="Liquid Yacht Wear Logo"
+                             class="footer-logo">
+
+                        <p class="footer-description">
+                            If your garment has the Liquid<br class="d-none d-xl-block">
+                            label inside you can be assured<br class="d-none d-xl-block">
+                            that it is designed specifically for<br class="d-none d-xl-block">
+                            yachting.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COLUMN 2: USA CONTACT -->
+                <div class="col-lg-3 col-md-6 col-12 footer-column">
+
+                    <h5 class="contact-heading">CONTACT US</h5>
+
+                    <!-- USA Flag -->
+                    <img
+                        src="https://flagcdn.com/w160/us.png"
+                        alt="USA Flag"
+                        class="flag">
+
+                    <h6 class="contact-title">
+                        FORT LAUDERDALE, USA
+                    </h6>
+
+                    <p class="contact-address">
+                        1512 South Federal Hwy<br>
+                        Ft. Lauderdale, FL 33316
+                    </p>
+
+                    <a href="tel:+19545238875" class="contact-link">
+                        Call us +1 954 523 8875
+                    </a>
+
+                    <a href="mailto:usa@example.com" class="contact-link">
+                        Email Us (USA)
+                    </a>
+
+                </div>
+
+
+                <!-- COLUMN 3: FRANCE CONTACT -->
+                <div class="col-lg-3 col-md-6 col-12 footer-column">
+
+                    <!-- Empty heading space to align with USA flag -->
+                    <h5 class="contact-heading invisible">
+                        CONTACT US
+                    </h5>
+
+                    <!-- France Flag -->
+                    <img
+                        src="https://flagcdn.com/w160/fr.png"
+                        alt="France Flag"
+                        class="flag">
+
+                    <h6 class="contact-title">
+                        ANTIBES, FRANCE
+                    </h6>
+
+                    <p class="contact-address">
+                        30 Rue Lacan, 06600<br>
+                        Antibes, France
+                    </p>
+
+                    <a href="tel:+33489821318" class="contact-link">
+                        Call Us +33 (0)4 89 82 13 18
+                    </a>
+
+                    <a href="mailto:france@example.com" class="contact-link">
+                        Email Us (FR)
+                    </a>
+
+                </div>
+
+
+                <!-- COLUMN 4: NAVIGATION LINKS -->
+                <div class="col-lg-3 col-md-6 col-12 footer-column">
+
+                    <ul class="footer-nav">
+
+                        <li>
+                            <a href="#">Recycle Yacht Uniform</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Our Services</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Customization</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Brands</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Contact</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Blog</a>
+                        </li>
+
+                        <li>
+                            <a href="#">Returns</a>
+                        </li>
+
+                        <li>
+                            <a href="#">FAQ</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= COPYRIGHT BAR ================= -->
+    <div class="copyright-bar">
+
+        <div class="container-fluid">
+
+            <div class="row align-items-center">
+
+                <!-- Copyright Text -->
+                <div class="col-md-8 col-9">
+
+                    <p class="copyright-text">
+                        © 2026 Liquid Yacht Wear
+                        &nbsp; | &nbsp;
+                        All Rights Reserved
+                    </p>
+
+                </div>
+
+                <!-- Social Media Icons -->
+                <div class="col-md-4 col-3 text-end">
+
+                    <div class="social-icons">
+
+                        <a href="#" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+    </section>
+        </section>
+    </body>
+</html>
